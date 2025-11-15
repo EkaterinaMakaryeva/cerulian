@@ -1,0 +1,68 @@
+-- User Profile Table
+-- Stores user's body measurements, clothing sizes, and photo information
+CREATE TABLE UserProfile (
+    id INTEGER PRIMARY KEY NOT NULL DEFAULT 1,
+    heightCm INTEGER,
+    bustCm INTEGER,
+    waistCm INTEGER,
+    hipsCm INTEGER,
+    sizeUS TEXT,
+    sizeUK TEXT,
+    sizeEU TEXT,
+    shoeSize TEXT,
+    ringSize TEXT,
+    underwearSize TEXT,
+    bodyPhotoPath TEXT,
+    blurFaceEnabled INTEGER NOT NULL DEFAULT 0,
+    createdAt INTEGER NOT NULL,
+    updatedAt INTEGER NOT NULL
+);
+
+-- Ensure only one user profile (single-user app)
+CREATE UNIQUE INDEX idx_user_profile_singleton ON UserProfile(id);
+
+-- Queries
+selectUserProfile:
+SELECT * FROM UserProfile WHERE id = 1;
+
+insertOrReplaceUserProfile:
+INSERT OR REPLACE INTO UserProfile(
+    id,
+    heightCm,
+    bustCm,
+    waistCm,
+    hipsCm,
+    sizeUS,
+    sizeUK,
+    sizeEU,
+    shoeSize,
+    ringSize,
+    underwearSize,
+    bodyPhotoPath,
+    blurFaceEnabled,
+    createdAt,
+    updatedAt
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+updateUserProfile:
+UPDATE UserProfile SET
+    heightCm = ?,
+    bustCm = ?,
+    waistCm = ?,
+    hipsCm = ?,
+    sizeUS = ?,
+    sizeUK = ?,
+    sizeEU = ?,
+    shoeSize = ?,
+    ringSize = ?,
+    underwearSize = ?,
+    bodyPhotoPath = ?,
+    blurFaceEnabled = ?,
+    updatedAt = ?
+WHERE id = 1;
+
+deleteUserProfile:
+DELETE FROM UserProfile WHERE id = 1;
+
+hasUserProfile:
+SELECT COUNT(*) > 0 FROM UserProfile WHERE id = 1;
