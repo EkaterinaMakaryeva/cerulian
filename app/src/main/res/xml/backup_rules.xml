@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude sensitive data from backup -->
+    <exclude domain="file" path="body/"/>
+    <exclude domain="file" path="originals/"/>
+    <exclude domain="file" path="processed/"/>
+</full-backup-content>

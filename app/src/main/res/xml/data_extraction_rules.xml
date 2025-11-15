@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="body/"/>
+        <exclude domain="file" path="originals/"/>
+        <exclude domain="file" path="processed/"/>
+    </cloud-backup>
+</data-extraction-rules>

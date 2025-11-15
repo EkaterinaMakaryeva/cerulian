@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cerulian</string>
+
+    <!-- Onboarding - Welcome -->
+    <string name="welcome_title">Your Private Wardrobe Assistant</string>
+    <string name="welcome_subtitle">Digitize your clothing, understand what you own, and create outfits that fit your body, occasion, and mood.</string>
+    <string name="welcome_feature_1">AI-powered outfit suggestions</string>
+    <string name="welcome_feature_2">All data stays on your device</string>
+    <string name="welcome_feature_3">Smart tagging and organization</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Onboarding - Body Setup -->
+    <string name="body_setup_title">Set Up Your Profile</string>
+    <string name="body_setup_subtitle">Help us understand your measurements for better fit recommendations</string>
+    <string name="tab_measurements">Measurements</string>
+    <string name="tab_photo">Body Photo</string>
+    <string name="tab_sizes">Sizes</string>
+
+    <string name="height_label">Height (cm)</string>
+    <string name="bust_label">Bust (cm)</string>
+    <string name="waist_label">Waist (cm)</string>
+    <string name="hips_label">Hips (cm)</string>
+
+    <string name="body_photo_instructions">Take a photo in form-fitting clothing (workout gear or swimsuit) for accurate body modeling. Stand straight, arms slightly away from body.</string>
+    <string name="upload_photo">Upload Photo</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="photo_uploaded">Photo uploaded successfully</string>
+
+    <string name="size_us_label">US Size</string>
+    <string name="size_uk_label">UK Size</string>
+    <string name="size_eu_label">EU Size</string>
+    <string name="shoe_size_label">Shoe Size</string>
+    <string name="ring_size_label">Ring Size</string>
+    <string name="underwear_size_label">Underwear Size</string>
+
+    <string name="continue_button">Continue</string>
+    <string name="skip_button">Skip</string>
+
+    <!-- Onboarding - Privacy -->
+    <string name="privacy_title">Your Privacy Matters</string>
+    <string name="privacy_subtitle">Here\'s how we protect your data</string>
+    <string name="privacy_point_1">All data stored locally on your device</string>
+    <string name="privacy_point_1_desc">Nothing is uploaded to cloud servers</string>
+    <string name="privacy_point_2">Face blurring option available</string>
+    <string name="privacy_point_2_desc">Anonymize your body photos if preferred</string>
+    <string name="privacy_point_3">Complete control over your data</string>
+    <string name="privacy_point_3_desc">Delete all data anytime with one tap</string>
+    <string name="blur_face_option">Blur my face in photos</string>
+    <string name="accept_continue">Accept &amp; Continue</string>
+
+    <!-- General -->
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="finish">Finish</string>
+</resources>
